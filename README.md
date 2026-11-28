@@ -2,6 +2,8 @@
 
 Official Otto connector: one remote MCP server and 38 content skills, for Cursor, Grok Bot, Claude, ChatGPT, Codex, Gemini CLI, and VS Code.
 
+[Otto](https://ottowebmaster.com) · [Connect an agent](https://ottowebmaster.com/mcp) · [Claude setup](https://ottowebmaster.com/introduction/mcp/claude) · [ChatGPT setup](https://ottowebmaster.com/introduction/mcp/chatgpt) · [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) · [Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms)
+
 The plugin is named **Otto**. GitHub could not use the org name `otto` (that login belongs to someone else), so these repos live in [ottowebmaster](https://github.com/ottowebmaster).
 
 MCP URL, no token:
@@ -10,7 +12,7 @@ MCP URL, no token:
 https://otto.islaintel.com/api/mcp
 ```
 
-Logo file: `assets/logo.png`. Hosted icon: https://otto.islaintel.com/images/otto-mcp-icon.png. A 512×512 PNG scaled up from the 192×192 icon is `assets/logo-512.png`.
+Logo file: `assets/logo.png`. Hosted icon: [otto-mcp-icon.png](https://otto.islaintel.com/images/otto-mcp-icon.png). A 512×512 PNG scaled up from the 192×192 icon is `assets/logo-512.png`.
 
 ## Install
 
@@ -26,7 +28,7 @@ Logo file: `assets/logo.png`. Hosted icon: https://otto.islaintel.com/images/ott
 | VS Code / Copilot | [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Otto-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=otto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fotto.islaintel.com%2Fapi%2Fmcp%22%7D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Otto-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=otto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fotto.islaintel.com%2Fapi%2Fmcp%22%7D&quality=insiders) |
 | ChatGPT | After the directory listing, install Otto there. Today, add the MCP URL as a custom connector (Developer Mode). |
 | Any MCP client | `https://otto.islaintel.com/api/mcp` |
-| Skills only | [IslaIntel/otto-content-skills](https://github.com/IslaIntel/otto-content-skills) |
+| Skills only | [ottowebmaster/otto-content-skills](https://github.com/ottowebmaster/otto-content-skills) |
 
 Thin repos, generated from this one:
 
@@ -82,17 +84,15 @@ What Julius still has to click is in [SUBMISSIONS.md](SUBMISSIONS.md).
 | `viral-reel-planner` | Plan a short-form video (Instagram Reel, YouTube Short; TikTok from what you paste) backwards from the one result you want, building the hook checklist from your own winners and losers pulled through the Otto MCP (skip rate, watch time, shares, saves) |
 | `weekly-social-review` | Weekly social media performance review across the platforms you choose (Instagram, Facebook, LinkedIn, YouTube), measured against your own baseline, ending in a short keep/change/test/stop plan for next week |
 
-The same 38 folders are in this repo under `skills/`. The skills-only pack, with the Claude installer, stays at [IslaIntel/otto-content-skills](https://github.com/IslaIntel/otto-content-skills).
+The same 38 folders are in this repo under `skills/`. The skills-only pack, with the Claude installer, stays at [ottowebmaster/otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
 
 ## Data
 
 This repo holds instructions and the address of Otto's MCP server. It has no tokens. When you use it, your agent sends the conversation to `https://otto.islaintel.com/api/mcp` over HTTPS, signed in as you.
 
-The plugin is free to install. It talks to the hosted Otto service at `https://otto.islaintel.com/api/mcp` (Starter or Pro).
+The plugin is free to install. It talks to the hosted [Otto](https://ottowebmaster.com) service (Starter or Pro). Setup for each agent is on [Connect an agent](https://ottowebmaster.com/mcp).
 
-Privacy: https://ottowebmaster.com/legal/privacy-policy
-Terms: https://ottowebmaster.com/legal/terms
-Support: otto@islaintel.com
+[Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms) · Support: [otto@islaintel.com](mailto:otto@islaintel.com)
 
 Reviewers: use OAuth, sign in, pick the org, and approve as an admin. Then call a read such as `otto_health`. No password belongs in this repo. IslaIntel will provision the test org.
 
