@@ -1,0 +1,30 @@
+{
+  "name": "otto",
+  "version": "0.1.0",
+  "description": "Otto reads the Instagram, Facebook, YouTube, LinkedIn, ads, and site numbers you connect, and 38 skills turn those numbers into the next post. You sign in in the browser. Free to install. The hosted Otto service is Starter or Pro.",
+  "author": {
+    "name": "Otto Webmaster",
+    "email": "otto@islaintel.com",
+    "url": "https://ottowebmaster.com"
+  },
+  "homepage": "https://ottowebmaster.com",
+  "repository": "https://github.com/ottowebmaster/otto",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "otto",
+    "marketing",
+    "social media",
+    "instagram",
+    "content",
+    "analytics",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "otto": {
+      "type": "http",
+      "url": "https://otto.islaintel.com/api/mcp"
+    }
+  }
+}

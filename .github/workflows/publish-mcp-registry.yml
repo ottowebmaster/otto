@@ -1,0 +1,21 @@
+# Publishes the io.github.ottowebmaster/mcp entry to the official MCP
+# Registry via GitHub OIDC. Do not run this until the ottowebmaster org
+# can mint an OIDC token for this repo. It does not publish the
+# com.ottowebmaster name; that one needs domain verification.
+name: Publish to MCP Registry (io.github namespace)
+on: workflow_dispatch
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: curl -sL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+      - name: Publish
+        run: |
+          cp server.github.json server.json
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

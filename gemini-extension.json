@@ -1,0 +1,12 @@
+{
+  "name": "otto",
+  "version": "0.1.0",
+  "description": "Otto reads the Instagram, Facebook, YouTube, LinkedIn, ads, and site numbers you connect, and 38 skills turn those numbers into the next post. You sign in in the browser. Free to install. The hosted Otto service is Starter or Pro.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "otto": {
+      "httpUrl": "https://otto.islaintel.com/api/mcp",
+      "description": "Otto hosted MCP. You sign in to Otto in the browser. No API key."
+    }
+  }
+}

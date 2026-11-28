@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ottowebmaster/mcp",
+  "title": "Otto",
+  "description": "Otto reads the Instagram, Facebook, YouTube, LinkedIn, ads, and site numbers you connect, and 38 skills turn those numbers into the next post. You sign in in the browser. Free to install. The hosted Otto service is Starter or Pro.",
+  "websiteUrl": "https://ottowebmaster.com",
+  "repository": {
+    "url": "https://github.com/ottowebmaster/otto",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "icons": [
+    {
+      "src": "https://otto.islaintel.com/images/otto-mcp-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://otto.islaintel.com/api/mcp"
+    }
+  ]
+}
