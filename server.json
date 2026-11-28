@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.ottowebmaster/mcp",
   "title": "Otto",
-  "description": "Otto reads the Instagram, Facebook, YouTube, LinkedIn, ads, and site numbers you connect, and 38 skills turn those numbers into the next post. You sign in in the browser. Free to install. The hosted Otto service is Starter or Pro.",
+  "description": "Otto reads the marketing accounts you connect; 38 skills turn that data into the next post.",
   "websiteUrl": "https://ottowebmaster.com",
   "repository": {
     "url": "https://github.com/ottowebmaster/otto",

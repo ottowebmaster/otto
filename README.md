@@ -39,8 +39,6 @@ Thin repos, generated from this one:
 - [ottowebmaster/codex-plugin](https://github.com/ottowebmaster/codex-plugin)
 - [ottowebmaster/copilot-plugin](https://github.com/ottowebmaster/copilot-plugin)
 
-What Julius still has to click is in [SUBMISSIONS.md](SUBMISSIONS.md).
-
 ## Skills
 
 | Skill | What it does |

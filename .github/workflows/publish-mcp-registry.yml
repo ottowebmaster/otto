@@ -3,7 +3,10 @@
 # can mint an OIDC token for this repo. It does not publish the
 # com.ottowebmaster name; that one needs domain verification.
 name: Publish to MCP Registry (io.github namespace)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
 permissions:
   id-token: write
   contents: read
