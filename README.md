@@ -1,10 +1,10 @@
-# Otto
+# Otto Webmaster
 
-Official Otto connector: one remote MCP server and 38 content skills, for Cursor, Grok Bot, Claude, ChatGPT, Codex, Gemini CLI, and VS Code.
+Official Otto Webmaster connector: one remote MCP server and 38 content skills, for Cursor, Grok Bot, Claude, ChatGPT, Codex, Gemini CLI, and VS Code.
 
-[Otto](https://ottowebmaster.com) · [Connect an agent](https://ottowebmaster.com/mcp) · [Claude setup](https://ottowebmaster.com/introduction/mcp/claude) · [ChatGPT setup](https://ottowebmaster.com/introduction/mcp/chatgpt) · [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) · [Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms)
+[Otto Webmaster](https://ottowebmaster.com) · [Connect an agent](https://ottowebmaster.com/mcp) · [Claude setup](https://ottowebmaster.com/introduction/mcp/claude) · [ChatGPT setup](https://ottowebmaster.com/introduction/mcp/chatgpt) · [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) · [Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms)
 
-The plugin is named **Otto**. GitHub could not use the org name `otto` (that login belongs to someone else), so these repos live in [ottowebmaster](https://github.com/ottowebmaster).
+The marketplace listing is **Otto Webmaster**; the plugin id stays `otto`. GitHub could not use the org name `otto` (that login belongs to someone else), so these repos live in [ottowebmaster](https://github.com/ottowebmaster).
 
 MCP URL, no token:
 
@@ -20,13 +20,13 @@ Logo file: `assets/logo.png`. Hosted icon: [otto-mcp-icon.png](https://otto.isla
 |---|---|
 | Claude Code | `/plugin marketplace add ottowebmaster/otto` then `/plugin install otto@otto` |
 | Claude directory | Connector and plugin are separate submissions. Until those are listed, add the MCP URL as a custom connector. |
-| Cursor | After the marketplace listing, search for Otto. Until then, add this repo as a plugin or paste the MCP URL. |
+| Cursor | After the marketplace listing, search for Otto Webmaster. Until then, add this repo as a plugin or use the [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) install link (OAuth only; no bearer token). |
 | Grok Bot | Same listing as Cursor. Custom connect uses the MCP URL. |
 | Grok Build | Add [ottowebmaster/grok-plugin](https://github.com/ottowebmaster/grok-plugin), or this repo. A catalog PR to xai-org/plugin-marketplace is still to be opened. |
 | Gemini CLI | `gemini extensions install https://github.com/ottowebmaster/gemini-cli-extension` |
 | Codex | Add [ottowebmaster/codex-plugin](https://github.com/ottowebmaster/codex-plugin), or `npx skills add ottowebmaster/codex-plugin` |
 | VS Code / Copilot | [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Otto-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=otto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fotto.islaintel.com%2Fapi%2Fmcp%22%7D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Otto-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=otto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fotto.islaintel.com%2Fapi%2Fmcp%22%7D&quality=insiders) |
-| ChatGPT | After the directory listing, install Otto there. Today, add the MCP URL as a custom connector (Developer Mode). |
+| ChatGPT | After the directory listing, install Otto Webmaster there. Today, add the MCP URL as a custom connector (Developer Mode). |
 | Any MCP client | `https://otto.islaintel.com/api/mcp` |
 | Skills only | [ottowebmaster/otto-content-skills](https://github.com/ottowebmaster/otto-content-skills) |
 
